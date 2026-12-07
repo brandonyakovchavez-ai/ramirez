@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Festivales — Autódromo Hermanos Rodríguez</title>
+  <link rel="icon" href="favicon.png" type="image/png" />
+  <link rel="stylesheet" href="css/estilos.css" />
+</head>
+<body>
+  <header class="encabezado">
+    <nav class="menu-principal" aria-label="Navegación principal">
+      <a href="index.html">Inicio</a>
+      <a href="festivales.html" class="activo">Festivales</a>
+      <a href="como-llegar.html">Cómo llegar</a>
+      <a href="supervivencia.html">Supervivencia</a>
+      <a href="multimedia.html">Multimedia</a>
+    </nav>
+  </header>
+
+  <section class="hero-secundario">
+    <div class="destellos-css" aria-hidden="true"></div>
+    <h1>Festivales Principales</h1>
+    <p>Selecciona un festival para conocer su historia, escenarios principales, mapa de referencia y detalles clave.</p>
+  </section>
+
+  <main class="contenido-secundario">
+    <section id="lista-festivales" class="bloque-info">
+      <h2>Elige un Festival</h2>
+
+      <div class="lista-festivales-horizontal">
+        <!-- 1. EDC -->
+        <a href="edc.html" class="tarjeta-festival-link">
+          <img src="img/portadaEDC.jpeg" alt="Escenario de EDC México" class="img-fest-izq" />
+          <div class="info-fest-der">
+            <h3>EDC</h3>
+            <span class="indicador-entrar">Ver información y mapa →</span>
+          </div>
+        </a>
+
+        <!-- 2. Coca-Cola Flow Fest -->
+        <a href="flow-fest.html" class="tarjeta-festival-link">
+          <img src="img/portadacocacola.jpeg" alt="Escenario de Coca-Cola Flow Fest" class="img-fest-izq" />
+          <div class="info-fest-der">
+            <h3>Coca-Cola Flow Fest</h3>
+            <span class="indicador-entrar">Ver información y mapa →</span>
+          </div>
+        </a>
+
+        <!-- 3. Tecate Emblema -->
+        <a href="tecate-emblema.html" class="tarjeta-festival-link">
+          <img src="img/portadaemblema.jpeg" alt="Escenario de Tecate Emblema" class="img-fest-izq" />
+          <div class="info-fest-der">
+            <h3>Tecate Emblema</h3>
+            <span class="indicador-entrar">Ver información y mapa →</span>
+          </div>
+        </a>
+
+        <!-- 4. Corona Capital -->
+        <a href="corona-capital.html" class="tarjeta-festival-link">
+          <img src="img/portadaCorona.jpeg" alt="Escenario de Corona Capital" class="img-fest-izq" />
+          <div class="info-fest-der">
+            <h3>Corona Capital</h3>
+            <span class="indicador-entrar">Ver información y mapa →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <div class="navegacion-retorno">
+      <a href="index.html" class="btn-secundario">Volver al inicio</a>
+      <a href="como-llegar.html" class="btn-principal">Siguiente: Cómo llegar</a>
+    </div>
+  </main>
+
+  <footer class="pie-pagina">
+    <div class="fila-enlaces-pie">
+      <div class="redes-izquierda" aria-label="Redes sociales parte izquierda">
+        <a href="https://whatsapp.com" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a>
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+
+      <div class="redes-derecha" aria-label="Contacto, ubicación y TikTok">
+        <a href="#modal-contacto" class="btn-info-modal" aria-label="Información de contacto">i</a>
+        <a href="https://maps.google.com/?q=Aut%C3%B3dromo+Hermanos+Rodr%C3%ADguez,+Ciudad+de+M%C3%A9xico" target="_blank" rel="noopener noreferrer">Ubicación · Autódromo Hermanos Rodríguez</a>
+        <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer">TikTok</a>
+      </div>
+    </div>
+
+    <div class="datos-autor-pie">
+      <p class="nombre-autor">Brandon Yakov Chavez Ramirez</p>
+      <p class="correo-autor"><a href="brandon.yakov.chavez@estudiantxs.uacm.edu.mx">brandon.yakov.chavez@estudiantxs.uacm.edu.mx</a></p>
+      <p class="nota-proyecto">Proyecto escolar • Computación II — Festivales en el Autódromo Hermanos Rodríguez</p>
+    </div>
+  </footer>
+
+  <div id="modal-contacto" class="modal-css" role="dialog" aria-modal="true" aria-labelledby="titulo-modal">
+    <div class="modal-caja">
+      <a href="#lista-festivales" class="cerrar-modal" aria-label="Cerrar ventana">✕</a>
+      <h2 id="titulo-modal">Información y Contacto</h2>
+      <p>Formulario escolar de retroalimentación sobre el sitio del Autódromo Hermanos Rodríguez.</p>
+
+      <form id="form-contacto" class="rotate-in-center" action="#" method="post">
+        <label for="contacto-nombre">Nombre completo</label>
+        <input type="text" id="contacto-nombre" name="nombre" placeholder="Escribe tu nombre" required />
+
+        <label for="contacto-correo">Correo electrónico</label>
+        <input type="email" id="contacto-correo" name="correo" placeholder="correo@ejemplo.com" required />
+
+        <fieldset class="fieldset-modal">
+          <legend>¿Sobre qué sección opinas?</legend>
+          <label class="opcion-inline"><input type="radio" name="seccion" value="festivales" checked /> Festivales</label>
+          <label class="opcion-inline"><input type="radio" name="seccion" value="como-llegar" /> Cómo llegar</label>
+          <label class="opcion-inline"><input type="radio" name="seccion" value="supervivencia" /> Supervivencia</label>
+          <label class="opcion-inline"><input type="radio" name="seccion" value="multimedia" /> Multimedia</label>
+        </fieldset>
+
+        <label for="contacto-mensaje">Comentarios o sugerencias</label>
+        <textarea id="contacto-mensaje" name="mensaje" rows="4" placeholder="Escribe aquí tu comentario..." required></textarea>
+
+        <label class="opcion-inline">
+          <input type="checkbox" id="contacto-acepto" required />
+          Acepto los términos de uso del formulario escolar
+        </label>
+
+        <div class="botones">
+          <button type="submit" class="boton rotate-in-center">Enviar</button>
+          <button type="reset" class="boton btn-limpiar-modal">Limpiar</button>
+          <a href="#lista-festivales" class="btn-secundario">Cerrar</a>
+        </div>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
